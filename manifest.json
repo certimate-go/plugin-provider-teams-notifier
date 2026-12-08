@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "teams",
+  "binary": "teams.exe",
+  "capability": "notify",
+  "description": "Send Adaptive Cards through a Microsoft Teams Workflows webhook.",
+  "display_name_key": "plugin.teams.name",
+  "icon": "icon.svg",
+  "protocol_version": 4,
+  "provider_type": "teams",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}

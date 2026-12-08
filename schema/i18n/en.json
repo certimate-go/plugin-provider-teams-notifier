@@ -1,0 +1,6 @@
+{
+  "plugin.teams.name": "Microsoft Teams",
+  "plugin.teams.description": "Send Adaptive Cards through a Microsoft Teams Workflows webhook.",
+  "plugin.teams.access.webhookUrl": "Webhook URL",
+  "plugin.teams.access.webhookUrl.help": "Use a Workflows webhook that accepts unauthenticated callers."
+}
