@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "teams",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "webhookUrl",
+        "valueType": "secret",
+        "labelKey": "plugin.teams.access.webhookUrl",
+        "required": true,
+        "secret": true,
+        "extraKey": "plugin.teams.access.webhookUrl.help"
+      }
+    ]
+  }
+}

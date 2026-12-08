@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "teams",
+  "category": "notify",
+  "schema": {
+    "columns": []
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "plugin.teams.name": "Microsoft Teams",
+  "plugin.teams.description": "通过 Microsoft Teams Workflows Webhook 发送自适应卡片。",
+  "plugin.teams.access.webhookUrl": "Webhook URL",
+  "plugin.teams.access.webhookUrl.help": "使用允许匿名调用方的 Workflows Webhook。"
+}
